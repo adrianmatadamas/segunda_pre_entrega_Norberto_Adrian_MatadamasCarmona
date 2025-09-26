@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador Reservas Restaurante</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Reservas Restaurante</h1>
+    </header>
+
+    <main>
+        <section id="formulario">
+            <h2>Agregar Reserva</h2>
+            <form id="form-reserva">
+                <input type="text" id="nombre" placeholder="Nombre del cliente" required>
+                <input type="date" id="fecha" required>
+                <input type="number" id="personas" placeholder="Número de personas" min="1" required>
+                <button type="submit">Agregar Reserva</button>
+            </form>
+        </section>
+
+        <section id="lista-reservas-section">
+            <h2>Lista de Reservas</h2>
+            <div id="lista-reservas"></div>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
